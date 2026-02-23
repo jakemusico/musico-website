@@ -5,6 +5,11 @@
   box-sizing: border-box;
 }
 
+html {
+  scrollbar-gutter: stable;
+  scroll-behavior: smooth;
+}
+
 body {
   font-family: "Segoe UI", sans-serif;
   margin: 0;
@@ -27,7 +32,8 @@ a {
 header {
   background-color: #25343F;
   color: white;
-  padding: 0 60px; 
+  padding: 0; 
+  margin: 0 0 -44px 0;
   height: 70px; 
   display: flex;
   align-items: center;
@@ -35,6 +41,8 @@ header {
   top: 0;
   z-index: 100;
   box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+  width: 100vw;
+  margin-left: calc(-50vw + 50%);
 }
 
 
@@ -44,6 +52,7 @@ header .navbar {
   justify-content: space-between;
   align-items: center;
   width: 100%;
+  padding: 0 60px;
 }
 
 
@@ -82,7 +91,7 @@ header .navbar {
 }
 
 .home-section {
-  margin: 0;
+  margin: 0px;
   padding: 60px 20px;
   min-height: 100vh;
   display: flex;
@@ -94,17 +103,33 @@ header .navbar {
   display: flex;
   align-items: center;
   gap: 60px;
-  width: 100%;
+  width: 100vw;
+  margin-left: calc(-48vw + 50%);
   max-width: none;
   background-color: white;
-  padding: 80px 80px 200px 80px;
+  padding: 80px 80px;
   border-radius: 15px;
   box-shadow: 0 15px 50px rgba(119, 119, 119, 0.356);
+  margin-top: 0;
+  margin-bottom: 0;
 }
 
 .home-text {
   flex: 1;
   padding-right: 20px;
+}
+
+.home-text h1 {
+  font-size: 60px;
+  margin-bottom: 20px;
+  font:  sans-serif;
+  color: #25343F;
+}
+.home-text p {
+  font-size: 18px;
+  margin-bottom: 30px;
+  color: #555;
+  font-family: "Segoe UI", sans-serif;
 }
 .cta-button {
   display:inline-block;
@@ -134,15 +159,160 @@ header .navbar {
   box-shadow: 0 10px 40px rgba(0, 0, 0, 0.15);
 }
 
-.projects-section {
-  margin: 10px;
+.skills-section {
+  margin: 0;
+  padding: 80px 60px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #EAEFEF;
+}
+
+.skills-container {
+    display: flex;
+  align-items: center;
+  gap: 60px;
+  width: 100vw;
+  margin-left: calc(-48vw + 50%);
+  max-width: none;
+  background-color: white;
+  padding: 80px 80px;
+  border-radius: 15px;
+  box-shadow: 0 15px 50px rgba(119, 119, 119, 0.356);
+  margin-top: 0;
+  margin-bottom: 0;
+
+}
+.skills-section h1, 
+.skills-section p {
+  text-align: center;
+  max-width: 800px;
 }
 
 .about-section {
-  margin: 10px;
+  margin: 0;
+  padding: 80px 60px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #EAEFEF;
 }
+
+.about-container {
+    display: flex;
+  align-items: center;
+  gap: 60px;
+  width: 100vw;
+  margin-left: 150px;
+  margin-right: 150px;
+  max-width: none;
+  background-color: white;
+  padding: 80px 80px;
+  border-radius: 15px;
+  box-shadow: 0 15px 50px rgba(119, 119, 119, 0.356);
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.about-section h1 {
+  text-align: left;
+  margin: 0 0 50px 0;
+  font-size: 50px;
+  color: #25343F;
+  font-weight: 700;
+}
+
+.about-content {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 80px;
+  width: 100%;
+}
+
+.about-story,
+.about-goals {
+  display: flex;
+  flex-direction: column;
+}
+
+.about-story h2,
+.about-goals h2 {
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: 2px;
+  text-transform: uppercase;
+  color: #25343F;
+  margin: 0 0 20px 0;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.about-story p {
+  color: #666;
+  line-height: 1.8;
+  font-size: 18px;
+  margin: 0 0 20px 0;
+  text-align: justify;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+.about-story p:last-child {
+  margin-bottom: 0;
+}
+
+.about-goals ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.about-goals li {
+  color: #666;
+  line-height: 2;
+  font-size: 18px;
+  margin-left: 0;
+  padding-left: 0;
+  position: relative;
+  padding-left: 20px;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+
 .contact-section {
-  margin: 10px;
+  margin: 0;
+  padding: 80px 60px;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background-color: #EAEFEF;
+}
+
+.contact-container {
+  display: flex;
+  align-items: center;
+  gap: 60px;
+  width: 100vw;
+  margin-left: calc(-48vw + 50%);
+  max-width: none;
+  background-color: white;
+  padding: 80px 80px;
+  border-radius: 15px;
+  box-shadow: 0 15px 50px rgba(119, 119, 119, 0.356);
+  margin-top: 0;
+  margin-bottom: 0;
+
+}
+.contact-section h1, 
+.contact-section p {
+  text-align: center;
+  max-width: 800px;
 }
 
 
