@@ -586,7 +586,6 @@ footer {
   font-family: 'Segoe UI', sans-serif;
 }
 
-/* Responsive layout tweaks */
 @media (max-width: 900px) {
   .navbar {
     padding: 0 1rem;
